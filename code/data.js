@@ -1,5 +1,5 @@
 /*
- * Claude 工作台 · 内容数据
+ * kyan 工作台 · 内容数据
  * ------------------------------------------------------------------
  * 这是站点唯一需要日常维护的文件。修改后刷新页面即可生效。
  *
@@ -28,7 +28,7 @@
 
   window.WORKBENCH_DATA = {
     meta: {
-      title: 'Claude 工作台',
+      title: 'kyan 工作台',
       tagline: '把重复的交付，变成一次点击。',
       version: '1.0.0',
       updatedAt: '2026-12-30'
@@ -92,7 +92,7 @@
 资源名称：《深夜食堂》全 23 卷 + 番外（高清 PDF）
 网盘链接：https://example.com/pan/comic-01
 提取码：C8K2
-解压密码：claude2026
+解压密码：kyan2026
 
 保存步骤：打开链接 → 输入提取码 → 转存到自己的网盘 → 下载后解压。
 温馨提示：链接 7 天内有效，请先转存；如提示失效，直接回复「补链」，我会在 10 分钟内处理。
@@ -100,7 +100,7 @@
         fields: [
           { label: '网盘链接', value: 'https://example.com/pan/comic-01', type: 'link' },
           { label: '提取码', value: 'C8K2', type: 'code' },
-          { label: '解压密码', value: 'claude2026', type: 'code' }
+          { label: '解压密码', value: 'kyan2026', type: 'code' }
         ],
         details: [
           {
@@ -114,7 +114,7 @@
             items: [
               '打开网盘链接，输入提取码 C8K2。',
               '先转存到自己的网盘，再下载压缩包。',
-              '解压密码为 claude2026，解压后即可阅读。'
+              '解压密码为 kyan2026，解压后即可阅读。'
             ]
           },
           {
@@ -227,7 +227,7 @@
 
 下载地址：https://example.com/download/player-setup
 备用地址：https://example.com/download/player-setup-backup
-激活码：CLDE-9F2K-7Q8M
+激活码：KYAN-9F2K-7Q8M
 
 安装步骤：
 1. 下载后解压，Windows 双击 setup.exe，macOS 打开 dmg 并拖入 Applications。
@@ -238,7 +238,7 @@
         fields: [
           { label: '下载地址', value: 'https://example.com/download/player-setup', type: 'link' },
           { label: '备用地址', value: 'https://example.com/download/player-setup-backup', type: 'link' },
-          { label: '激活码', value: 'CLDE-9F2K-7Q8M', type: 'code' },
+          { label: '激活码', value: 'KYAN-9F2K-7Q8M', type: 'code' },
           { label: '适用系统', value: 'Windows 10+ / macOS 12+', type: 'text' }
         ],
         details: [
@@ -256,7 +256,7 @@
             type: 'image',
             heading: '图片描述 · 激活界面',
             caption: '图 1｜激活设置页',
-            description: '播放器设置页截图：左侧导航选中「激活」，右侧输入框内为 16 位激活码（中间用连字符分组），下方状态栏显示绿色「已激活 · 永久有效」，右下角是「立即激活」按钮。'
+            description: '播放器设置页截图：左侧导航选中「激活」，右侧输入框内为 14 位激活码（中间用连字符分组），下方状态栏显示绿色「已激活 · 永久有效」，右下角是「立即激活」按钮。'
           },
           {
             type: 'text',
@@ -326,7 +326,7 @@ iPhone：用 Safari 打开下载页，按提示安装描述文件，再到「设
         message: `您好，换机 / 重装后的激活恢复已经为您登记：
 
 订单编号：CL20261230
-恢复激活码：CLDE-R3ST-8N2P
+恢复激活码：KYAN-R3ST-8N2P
 下载地址：https://example.com/download/player-setup
 
 请先在新设备安装播放器，再进入「设置 - 激活」输入上方恢复激活码。
@@ -334,7 +334,7 @@ iPhone：用 Safari 打开下载页，按提示安装描述文件，再到「设
 如新设备仍提示「激活码已被使用」，请把设备名称与提示截图发我，我为您手动释放名额。`,
         fields: [
           { label: '订单编号', value: 'CL20261230', type: 'text' },
-          { label: '恢复激活码', value: 'CLDE-R3ST-8N2P', type: 'code' },
+          { label: '恢复激活码', value: 'KYAN-R3ST-8N2P', type: 'code' },
           { label: '下载地址', value: 'https://example.com/download/player-setup', type: 'link' }
         ],
         details: [

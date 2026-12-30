@@ -1,4 +1,4 @@
-# Claude 工作台 · Personal Desk
+# kyan 工作台 · Personal Desk
 
 > 把重复的交付，变成一次点击。
 
@@ -102,7 +102,7 @@ python3 -m http.server 4173
 
 ## 数据与兼容性说明
 
-- 收藏、最近复制、今日复制次数保存在浏览器 `localStorage`（键名前缀 `claude-desk.v1.`），不会上传到任何服务器；更换设备或清除站点数据后会重置为默认状态。
+- 收藏、最近复制、今日复制次数保存在浏览器 `localStorage`（键名前缀 `kyan-desk.v1.`），不会上传到任何服务器；更换设备或清除站点数据后会重置为默认状态。
 - 页面没有后端、没有统计脚本，也不加载外部字体或图片。
 - 剪贴板优先使用 `navigator.clipboard.writeText`（需要 HTTPS 或 localhost），失败时降级为 `document.execCommand('copy')`。
 - 已在 Chrome / 1440、1280、1024、768、390、360、320 像素宽度下验证布局、复制、搜索、筛选、收藏、深链与抽屉交互。

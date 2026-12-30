@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Claude 工作台 · 交互逻辑
+   kyan 工作台 · 交互逻辑
    无框架、无构建步骤；数据来自 window.WORKBENCH_DATA（data.js）
    ========================================================================== */
 (function () {
@@ -22,9 +22,9 @@
   /* ------------------------------ 常量与工具 ------------------------------ */
 
   var STORAGE_KEYS = {
-    stars: 'claude-desk.v1.stars',
-    recent: 'claude-desk.v1.recent',
-    today: 'claude-desk.v1.today'
+    stars: 'kyan-desk.v1.stars',
+    recent: 'kyan-desk.v1.recent',
+    today: 'kyan-desk.v1.today'
   };
 
   var WEEKDAYS = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
@@ -123,6 +123,17 @@
       fields: Array.isArray(memo.fields) ? memo.fields : [],
       details: Array.isArray(memo.details) ? memo.details : []
     });
+  });
+
+  // 品牌更名兼容：如果新键还没有数据，自动沿用旧版键里的收藏 / 最近复制 / 今日计数
+  Object.keys(STORAGE_KEYS).forEach(function (name) {
+    var legacyKey = STORAGE_KEYS[name].replace('kyan-desk.', 'claude-desk.');
+    try {
+      if (window.localStorage.getItem(STORAGE_KEYS[name]) === null) {
+        var legacyValue = window.localStorage.getItem(legacyKey);
+        if (legacyValue !== null) window.localStorage.setItem(STORAGE_KEYS[name], legacyValue);
+      }
+    } catch (error) { /* 忽略存储不可用的情况 */ }
   });
 
   var starOverrides = readJSON(STORAGE_KEYS.stars, {});
