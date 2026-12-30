@@ -4,7 +4,7 @@
 
 一个为数字商品发货场景准备的个人工作台：把常用发货话术、链接、提取码、安装步骤和图片说明集中在一页，**一键复制、快速查看详情**。纯静态站点，无框架、无构建步骤、无外部 CDN 依赖，部署在 GitHub Pages，手机和电脑自动适配。
 
-**在线访问：** <https://w-ky.github.io/claude-workbench/>
+**在线访问：** <https://w-ky.github.io/>
 
 ## 预览
 
@@ -98,7 +98,7 @@ python3 -m http.server 4173
 1. 推送到 `main` 分支（`code/` 或工作流文件有变更时自动触发），或在 Actions 页面手动运行 **Deploy to GitHub Pages**。
 2. 工作流使用官方 `actions/configure-pages`、`actions/upload-pages-artifact`、`actions/deploy-pages`，上传 `code/` 目录并部署。
 3. 仓库 **Settings → Pages → Build and deployment** 的 Source 应为 **GitHub Actions**。
-4. 部署完成后访问：<https://w-ky.github.io/claude-workbench/>。
+4. 部署完成后访问：<https://w-ky.github.io/>。
 
 ## 数据与兼容性说明
 
