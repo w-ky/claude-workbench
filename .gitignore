@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# 编辑器 / 系统临时文件
+.idea/
+.vscode/
+*.swp
+*~
+
+# 本地日志与依赖（本项目无依赖，仅作兜底）
+*.log
+node_modules/
+
+# 工作台本地记忆目录
+.workbuddy-ai/
