@@ -46,7 +46,7 @@
 │   ├── data.js                  # 全部备忘录内容（日常只需改这里）
 │   ├── app.js                   # 筛选、搜索、复制、抽屉、本地存储
 │   ├── favicon.svg              # 站点图标
-│   └── og-cover.png             # 社交分享封面（1200×630）
+│   └── og-cover.jpg             # 社交分享封面（1200×630）
 ├── docs/                        # README 使用的预览截图
 ├── .github/workflows/pages.yml  # 自动发布 code/ 到 GitHub Pages
 ├── README.md
