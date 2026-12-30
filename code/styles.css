@@ -715,11 +715,12 @@ mark {
   fill: currentColor;
 }
 
-.stamp-spark path {
+.stamp-mark path {
   fill: none;
   stroke: currentColor;
-  stroke-width: 2.3;
+  stroke-width: 3.4;
   stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* --------------------------------------------------------------------------
